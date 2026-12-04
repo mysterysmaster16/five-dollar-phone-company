@@ -40,13 +40,13 @@
   </header>
 
   <h1>Every accessory. <span class="price-tag">$5</span></h1>
-  <p class="lede">Charger cables, cases, screen protectors and more — every item five dollars. No fine print, no subscriptions. Order below and we confirm by text.</p>
+  <p class="lede">Charger cables, cases, screen protectors and more — every item five dollars. No fine print, no subscriptions. Order below and we confirm by text. Your order ships straight to your door — delivery usually takes about 1–2 weeks.</p>
 
   <h2>How it works</h2>
   <ol class="steps">
     <li>Pick what you want from the list below.</li>
     <li>Send the order form — name, phone number, and what you want.</li>
-    <li>We text you back to confirm and arrange pickup or delivery.</li>
+    <li>We text you back to confirm, then place your order — it ships straight to your door, usually about 1–2 weeks.</li>
   </ol>
 
   <h2 id="products">Products — all $5</h2>
@@ -66,6 +66,8 @@
     <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
     <label for="phone">Phone number — we confirm by text</label>
     <input type="tel" id="phone" name="phone" placeholder="Your mobile number" autocomplete="tel" required>
+    <label for="address">Delivery address — your order ships straight to you</label>
+    <textarea id="address" name="delivery_address" rows="2" placeholder="Street, city, state, ZIP" required></textarea>
     <label for="order-details">What do you want? (product + quantity)</label>
     <textarea id="order-details" name="order" rows="3" placeholder="e.g. 2x USB-C cables, 1x iPhone 15 case — or BULK: 50x cables for my shop" required></textarea>
     <label for="notes">Anything else? (optional)</label>
