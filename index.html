@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The $5 Phone Company — Phone accessories for five dollars</title>
+<meta name="description" content="Phone accessories for five dollars. Charger cables, cases, screen protectors and more. Bulk pricing for local businesses. St. Petersburg, FL.">
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0f1115;color:#e8eaf0;line-height:1.6}
+  a{color:#7cc4ff}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+  header{padding:28px 0 8px}
+  header .brand{font-size:28px;font-weight:800;letter-spacing:.5px}
+  header .brand span{color:#4ade80}
+  header p{color:#9aa3b2;margin:4px 0 0}
+  h1{font-size:38px;line-height:1.15;margin:28px 0 8px}
+  h2{font-size:24px;margin:44px 0 8px}
+  h3{font-size:18px;margin:0 0 4px}
+  .lede{font-size:19px;color:#c6ccd8}
+  .price-tag{display:inline-block;background:#4ade80;color:#06210f;font-weight:800;border-radius:8px;padding:2px 10px;font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:20px}
+  .card{background:#171a21;border:1px solid #262b36;border-radius:12px;padding:18px}
+  .card p{margin:4px 0;color:#c6ccd8}
+  .card .price{font-size:22px;font-weight:800;color:#4ade80;margin-top:8px}
+  .note{background:#171a21;border:1px solid #262b36;border-radius:12px;padding:16px 18px;color:#c6ccd8}
+  .steps{counter-reset:step}
+  .steps li{margin:8px 0}
+  form{background:#171a21;border:1px solid #262b36;border-radius:12px;padding:20px;margin-top:16px}
+  label{display:block;font-weight:600;margin:14px 0 4px}
+  input,textarea,select{width:100%;box-sizing:border-box;background:#0f1115;border:1px solid #3a4152;color:#e8eaf0;border-radius:8px;padding:10px 12px;font-size:16px}
+  button{background:#4ade80;color:#06210f;font-weight:800;border:0;border-radius:8px;padding:12px 22px;font-size:17px;cursor:pointer;margin-top:18px}
+  footer{margin-top:56px;border-top:1px solid #262b36;padding-top:20px;color:#9aa3b2;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">The <span>$5</span> Phone Company</div>
+    <p>Phone accessories. Five dollars. That's the whole idea. — St. Petersburg, FL</p>
+  </header>
+
+  <h1>Every accessory. <span class="price-tag">$5</span></h1>
+  <p class="lede">Charger cables, cases, screen protectors and more — every item five dollars. No fine print, no subscriptions. Order below and we confirm by text.</p>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>Pick what you want from the list below.</li>
+    <li>Send the order form — name, phone number, and what you want.</li>
+    <li>We text you back to confirm and arrange pickup or delivery.</li>
+  </ol>
+
+  <h2 id="products">Products — all $5</h2>
+  <!-- PRODUCTS: 13 Temu items go here as .card blocks once the product check reports back. -->
+  <p class="note">Our first drop — 13 accessories, all $5 — is being added right now. Check back shortly, or send the form below and tell us what you need.</p>
+  <div class="grid" id="product-grid"></div>
+
+  <h2>Buying for a business?</h2>
+  <p>Phone repair shops, convenience stores, salons, offices — if you sell or hand out accessories, we do bulk. Same products, bulk pricing. Use the same form below and write "BULK" plus how many you need, and we'll text you a price.</p>
+
+  <h2 id="order">Order</h2>
+  <form action="https://formsubmit.co/mysterysmaster16@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New $5 Phone Company order">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" style="display:none">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+    <label for="phone">Phone number — we confirm by text</label>
+    <input type="tel" id="phone" name="phone" placeholder="Your mobile number" autocomplete="tel" required>
+    <label for="order-details">What do you want? (product + quantity)</label>
+    <textarea id="order-details" name="order" rows="3" placeholder="e.g. 2x USB-C cables, 1x iPhone 15 case — or BULK: 50x cables for my shop" required></textarea>
+    <label for="notes">Anything else? (optional)</label>
+    <textarea id="notes" name="notes" rows="2" placeholder="e.g. best time to reach you, pickup or delivery"></textarea>
+    <button type="submit">Send my order</button>
+  </form>
+  <p class="note" style="margin-top:14px">Your phone number is used only to confirm your order. We don't sell it or share it.</p>
+
+  <footer>
+    <p><strong style="color:#e8eaf0">The $5 Phone Company</strong><br>St. Petersburg, FL<br>Email: <a href="mailto:infinitelooplivingintel@outlook.com">infinitelooplivingintel@outlook.com</a></p>
+  </footer>
+</div>
+</body>
+</html>
