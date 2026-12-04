@@ -43,7 +43,7 @@
   </header>
 
   <h1>Every accessory. <span class="price-tag">From $5</span></h1>
-  <p class="lede">Charger cables, cases, screen protectors and more — prices start at five dollars, and the nicer ones cost a little more. No fine print, no subscriptions. Order below and we confirm by text. Your order ships straight to your door — delivery usually takes about 1–2 weeks.</p>
+  <p class="lede">Charger cables, cases, screen protectors and more — prices start at five dollars, and the nicer ones cost a little more. No fine print, no subscriptions. Order below and we confirm by text. Your order ships straight to your door — delivery usually takes about 1–2 weeks. Need it fast? Choose fast shipping on the form — $2 plus the faster shipping charge.</p>
   <p class="promo">10% off orders over $50 — we apply it when we text you to confirm.</p>
 
   <h2>How it works</h2>
@@ -97,6 +97,11 @@
     <input type="tel" id="phone" name="phone" placeholder="Your mobile number" autocomplete="tel" required>
     <label for="address">Delivery address — your order ships straight to you</label>
     <textarea id="address" name="delivery_address" rows="2" placeholder="Street, city, state, ZIP" required></textarea>
+    <label for="shipping">Shipping</label>
+    <select id="shipping" name="shipping">
+      <option value="Standard — free, about 1–2 weeks" selected>Standard — free, about 1–2 weeks</option>
+      <option value="Fast — $2 plus the faster shipping charge, a few days">Fast — $2 plus the faster shipping charge, a few days</option>
+    </select>
     <label for="order-details">What do you want? (product + quantity)</label>
     <textarea id="order-details" name="order" rows="3" placeholder="e.g. 2x USB-C cables, 1x iPhone 15 case — or BULK: 50x cables for my shop" required></textarea>
     <label for="notes">Anything else? (optional)</label>
