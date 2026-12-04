@@ -56,20 +56,20 @@ Pricing rules (David):
 - eBay title: 3 Pack Privacy Tempered Glass Screen Protector iPhone 16 15 14 13 12 11 Pro
 
 ## 8. Transparent Shockproof Phone Case, Samsung Galaxy
-- Temu cost: $1.29 | 4.7 stars, 719 reviews, 97K+ sold, brand MALUUBA.
-- Fits: Galaxy S8 / S9 / S10 / S10+ / S23 / S22 / S21 / S20 FE 5G.
+- Temu cost: $1.98 (new in-stock listing goods 606921507582431, Local Warehouse, verified 2026-12-04 13:26 EST; original MALUUBA listing $1.29 sold out).
+- Fits (listing title): Galaxy S8 / S9 / S10 / S10+ / S23 / S22 / S21 / S20 FE 5G. FLAG: Temu's model selector for this listing showed a different set (A-series/Note/Moto) — verify before ordering.
 - Store: $5 | eBay: $3.50
 - eBay title: Clear Shockproof Case Samsung Galaxy S23 S22 S21 S20 FE S10 S9 S8 Transparent
 
 ## 9. MagSafe Shockproof Matte Case, Samsung Galaxy
-- Temu cost: $2.08 | 4.7 stars, 540 reviews, 75K+ sold. Magnetic.
-- Fits: Galaxy S23 Ultra / S22 / S21 Plus / S20 FE.
-- Store: $5 | eBay: $5.50
+- Temu cost: $4.74 (new in-stock KODAK magnetic listing goods 606680720994297, Local Warehouse, verified 2026-12-04 13:26 EST; original $2.08 listing sold out; this one is clear, not matte).
+- Fits (model selector, 25): Galaxy S22 5G / S22+ 5G / S22 Ultra 5G / S23 / S23+ / S23 FE / S23 Ultra / S24 / S24 Plus / S24 Ultra / S24 FE / S25 / S25 Plus / S25 Ultra / S25 Edge / S26 / S26 Edge / S26 Ultra / S26 Plus / A15 / A16 / A35 / A36 / A54 5G / A56. FLAG: title also names S21 Plus, S20 FE, Note 20 Ultra, A55, A06, A26 — not in the selector.
+- Store: $10.50 | eBay: $12.50
 - eBay title: MagSafe Magnetic Shockproof Matte Case Samsung Galaxy S23 Ultra S22 S21
 
 ## 10. Magnetic Clear Phone Case, iPhone
-- Temu cost: $1.19 | 4.8 stars, 582 reviews, 100K+ sold. Wireless charging, anti-yellow.
-- Fits: iPhone 17 Air / 16 / 15 / 14 / 13 / 12 / 11 Pro Max / Plus.
+- Temu cost: $0.59 (new in-stock HOSWN listing goods 607075197150323, Lightning Deal, 982 sold, verified 2026-12-04 13:26 EST; original $1.19 listing sold out). Wireless charging, anti-yellow.
+- Fits (model selector, 29): iPhone 11 / 11 Pro / 11 Pro Max / 12 / 12 Pro / 12 Pro Max / 13 / 13 Pro / 13 Pro Max / 14 / 14 Plus / 14 Pro / 14 Pro Max / 15 / 15 Pro / 15 Plus / 15 Pro Max / 16 / 16 Pro / 16 Plus / 16e / X/XS / XS Max / 17 / 17 Air / 17 Pro / 17 Pro Max / 18 Pro / 18 Pro Max.
 - Store: $5 | eBay: $3.50
 - eBay title: Magnetic Clear Case iPhone 17 16 15 14 13 12 11 Pro Max Wireless Charging
 
@@ -91,20 +91,23 @@ Pricing rules (David):
 - eBay title: Universal Phone Ring Holder Stand 360 Rotating Magnetic Mount Finger Grip
 
 ## 14. KODAK Galaxy Case, Lens Slide Cover + Magnetic Ring Stand
-- Temu cost: $5.83 | 4.9 stars, 64 reviews, 525 sold. VERIFIED IN STOCK (batch 1).
-- Fits: Galaxy S23–S26.
-- Store: $13 | eBay: $15
+- Temu cost: $5.30 (new in-stock listing goods 607310403475519, verified 2026-12-04 13:26 EST; batch-1 listing was $5.83, sold out). Colors: Mixed Color 1/2/3.
+- Fits (model selector, 15): Galaxy S23 / S23+ / S23 FE / S23 Ultra / S24 / S24 Plus / S24 Ultra / S24 FE / S25 / S25 FE / S25 Plus / S25 Ultra / S26 / S26 Plus / S26 Ultra.
+- Store: $11.50 | eBay: $14
 - eBay title: KODAK Galaxy S23 S24 S25 S26 Case Lens Slide Cover Magnetic Ring Stand
 
 ## 15. KODAK Galaxy Case with Stand
-- Temu cost: $6.47 | 4.6 stars, 11 reviews, 111 sold. VERIFIED IN STOCK (batch 1).
+- Temu cost: $6.47 | 4.6 stars, 11 reviews, 111 sold. VERIFIED IN STOCK (batch 1 listing sold out, then found in stock again 2026-12-04 13:26 EST, same goods_id). Colors: Black / Blue / Golden.
+- Fits (model selector, 12 distinct): Galaxy S23 / S23+ / S23 Ultra / S24 / S24 Plus / S24 Ultra / S25 / S25 Plus / S25 Ultra / S26 / S26 Plus / S26 Ultra.
 - Store: $14.50 | eBay: $17
 - eBay title: KODAK Galaxy Phone Case with Stand Shockproof Protective Cover
 
+## Back in stock on Temu — OOS badges removed from store 2026-12-04 ~13:26 EST
+- Glitter Shockproof Phone Case, Clear — Temu $1.34, 150K+ sold, 4.8 stars — Store $5 (LIVE, photos + full fit list). Colors: Transparent Pink / Transparent / Transparent Black.
+- Diamond Sparkle Phone Case — Temu $2.31, 68K+ sold, 4.8 stars — Store $5 (LIVE, full fit list; photos still needed). Colors: Pink Red / White.
+- Christmas Glitter Holiday Collage Case — Temu $0.60 — Store $5 (LIVE, photo + full fit list). Colors: Black / White / Pink.
+
 ## OUT OF STOCK on Temu — store only, "expect delivery next week"
-- Glitter Shockproof Phone Case, Clear — Temu $1.34, 150K+ sold, 4.8 stars — Store $5 (LIVE)
-- Diamond Sparkle Phone Case — Temu $2.31, 68K+ sold, 4.8 stars — Store $5 (LIVE)
-- Christmas Glitter Holiday Collage Case — Temu $0.60 — Store $5 (not yet listed)
 - Pink Floral Vine Transparent Case — sold out, no price shown (not yet listed)
 - Magnetic Samsung Bumper Stand Case — sold out, no price shown (not yet listed)
 - Magnetic Thin Plating Case, Full Camera Protection — sold out, no price shown (not yet listed)
